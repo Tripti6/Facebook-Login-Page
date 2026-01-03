@@ -1,0 +1,64 @@
+:root {
+  --brand-blue: #1826f2;
+  --dark-blue: #030303;
+  --bg-gray: #f0f2f5;
+  --white: #205cb6;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-gray);
+}
+
+/* Auth Screens */
+.auth-wrapper {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--dark-blue);
+}
+
+.card-ui {
+  background: var(--white);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+}
+
+.brand-title { color: var(--dark-blue); font-size: 2rem; margin-bottom: 25px; }
+
+.input-field { margin-bottom: 15px; }
+
+.input-field input {
+  width: 90%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #f9f9f9;
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 12px;
+  background: var(--brand-blue);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Feed Styles */
+.navbar { background: var(--dark-blue); color: white; padding: 1rem 0; }
+.nav-content { display: flex; justify-content: space-between; max-width: 1000px; margin: auto; align-items: center; }
+.menu-links a { color: white; text-decoration: none; margin-left: 20px; font-weight: 500; }
+
+.feed-container { max-width: 600px; margin: 30px auto; }
+.feed-card { background: white; border-radius: 10px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.avatar-sm { width: 45px; height: 45px; border-radius: 50%; vertical-align: middle; margin-right: 10px; }
+.action-btn { background: #e4e6eb; border: none; padding: 8px 15px; border-radius: 5px; cursor: pointer; margin-right: 5px; }

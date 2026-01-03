@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect - Sign In</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="auth-wrapper">
+    <div id="login-box" class="card-ui">
+      <h1 class="brand-title">Connect</h1>
+      <form id="auth-login-form">
+        <div class="input-field">
+          <input type="email" id="user-mail" placeholder="Email Address" required>
+        </div>
+        <div class="input-field">
+          <input type="password" id="user-pass" placeholder="Password" required>
+        </div>
+        <button type="submit" class="primary-btn">Log In</button>
+        <p class="status-alert" id="auth-error-output"></p>
+      </form>
+      <div class="divider">
+        <span class="text-sep">OR</span>
+      </div>
+      <button class="fb-social-btn" id="fb-trigger">Continue with Social Account</button>
+      <div class="switch-mode">
+        <a href="javascript:void(0)" id="go-to-signup">Don't have an account? Sign Up</a>
+      </div>
+    </div>
+
+    <div id="register-box" class="card-ui" style="display: none;">
+      <h1 class="brand-title">Join Connect</h1>
+      <form id="auth-signup-form">
+        <div class="input-field">
+          <input type="text" id="reg-name" placeholder="Full Name" required>
+        </div>
+        <div class="input-field">
+          <input type="email" id="reg-email" placeholder="Email Address" required>
+        </div>
+        <div class="input-field">
+          <input type="password" id="reg-pass" placeholder="Create Password" required>
+        </div>
+        <button type="submit" class="primary-btn">Create Account</button>
+        <p class="status-alert" id="reg-error-output"></p>
+      </form>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
